@@ -1,0 +1,15 @@
+# robots.txt - Gemilang Katun Outbound
+# https://outbound-lingkungan.netlify.app/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://outbound-lingkungan.netlify.app/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin paths
+Disallow: /admin/
+Disallow: /private/
